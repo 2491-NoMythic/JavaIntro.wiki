@@ -8,7 +8,6 @@ That's it. If we loaded that onto the Circuit Playground it would print that to 
 package examples.a_helloworld;
 
 public class HelloWorld {
-
     public static void main(String[] args) throws Exception {
         System.out.println("Hello, World!");
     }
@@ -31,6 +30,8 @@ Whew! That's a lot just to get to the one line of code we cared about:
 Most things in Java are classes, and System is a "built in" class, like how `print` is built into Python. But `print` in Java is accessed from the System class, that has another class for handling output to the console, called 'out', which has the function `println` (for print line) on it. 
 
 Nothing seems simple in Java, does it? Don't worry too much about all that yet. We will slip in explanations of all of these things as we go along. 
+
+Did you notice the `;` at the end of the println statement? Java lines end with one. Python didn't have anything. Python needed very precise spacing for code blocks. Java uses `{ }` for code blocks.
 
 If you want to move along go ahead, and check out [variables](Variables)
 
