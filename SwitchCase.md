@@ -30,4 +30,8 @@ Instead of `if (value == something)` we say `switch(something)` and then provide
 
 Last bit there is the `default`. If no `case` statement matches, we would end up in the default. If is wise to always put a default there to catch anything you were not expecting. 
 
+We used an int for our variable on purpose. We are mostly stuck with using an int. No floats or Strings. We can use something called an enum. We will talk about them later - they get a whole page, but if you want to check the examples, under /i_enums/SwitchSimpleEnum go right ahead.
+
+Otherwise, lets look at [functions](Functions)
+
 
