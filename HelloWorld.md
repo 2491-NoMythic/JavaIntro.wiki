@@ -28,7 +28,7 @@ public class HelloWorld {
 
 Whew! That's a lot just to get to the one line of code we cared about:
 `System.out.println("Hello, World!");`
-Most things in Java are classes, and System is a "built in" class, like how `print` is built into Python. But `print` in Java is accessed from the System class, that has another class for handling output to the console, called 'out', the has the `println` (for print line) on it. 
+Most things in Java are classes, and System is a "built in" class, like how `print` is built into Python. But `print` in Java is accessed from the System class, that has another class for handling output to the console, called 'out', which has the function `println` (for print line) on it. 
 
 Nothing seems simple in Java, does it? Don't worry too much about all that yet. We will slip in explanations of all of these things as we go along. 
 
