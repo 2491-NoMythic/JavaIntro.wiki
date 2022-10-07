@@ -64,7 +64,7 @@ The add function is now defining a return type of int, and two parameters that a
 
 The main method is just using this add method to demonstrate.
 
-Could you make other methods to subtract, multiply, and divide? Make these methods, then see if you can do ((3 + 7) / 2 - 1) * 2 = 8. Yes, I am aware that you can just do the math without functions, but lets explore functions here.
+Could you make other methods to subtract, multiply, and divide? Make these methods, then see if you can do `((3 + 7) / 2 - 1) * 2 = 8`. Yes, I am aware that you can just do the math without functions, but lets explore functions here.
   
 Now lets take a bit more of a look at [strings](Strings).
  
